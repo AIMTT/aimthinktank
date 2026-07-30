@@ -138,9 +138,26 @@
     }
 
     .navbar-brand {
-      font-size: 1rem;
-      letter-spacing: 0.16em;
-    }
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--white);
+  font-size: 1rem;
+  letter-spacing: 0.16em;
+}
+
+.navbar-brand:hover,
+.navbar-brand:focus {
+  color: var(--white);
+}
+
+.navbar-logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: var(--white);
+}
 
     .navbar-nav {
       align-items: center;
@@ -722,6 +739,17 @@
     }
 
     @media (max-width: 767px) {
+      .navbar-logo {
+        width: 36px;
+        height: 36px;
+      }
+
+      .navbar-brand {
+        gap: 9px;
+        font-size: 0.86rem;
+        letter-spacing: 0.1em;
+      }
+      
       .hero-title {
         font-size: 3.45rem;
       }
@@ -771,11 +799,20 @@
     <div class="container">
 
       <a
-        class="navbar-brand fw-bold"
-        href="#home"
-      >
-        AIM THINK TANK
-      </a>
+  class="navbar-brand fw-bold"
+  href="#home"
+  aria-label="AIM THINK TANK Home"
+>
+  <img
+    src="AIM icon.jpg"
+    alt="AIM THINK TANK Logo"
+    class="navbar-logo"
+  />
+
+  <span>
+    AIM THINK TANK
+  </span>
+</a>
 
       <button
         class="navbar-toggler"
