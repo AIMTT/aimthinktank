@@ -443,7 +443,11 @@
       right: 42px;
       bottom: 34px;
       z-index: 4;
-      color: rgba(23, 23, 22, 0.56);
+      padding: 4px 8px;
+      color: var(--primary-dark);
+      background-color: rgba(244, 239, 227, 0.94);
+      text-decoration: underline;
+      text-underline-offset: 0.24em;
       font-size: 0.7rem;
       font-weight: 700;
       letter-spacing: 0.14em;
@@ -672,6 +676,27 @@
     .project-card:hover {
       transform: translateY(-8px);
       border-color: rgba(181, 152, 109, 0.7);
+    }
+
+    #grand-oasis {
+      padding: 0;
+    }
+
+    #grand-oasis::before {
+      content: none;
+    }
+
+    .grand-oasis-sketch {
+      display: block;
+      flex: 1 0 auto;
+      width: 100%;
+      height: clamp(12rem, 19vw, 15rem);
+      object-fit: cover;
+      object-position: center 54%;
+    }
+
+    .grand-oasis-details {
+      padding: 24px clamp(24px, 3vw, 38px) 30px;
     }
 
     .project-type {
@@ -1160,9 +1185,9 @@
       />
     </div>
 
-    <div class="hero-project-note">
-      Cottage Project · Sammamish, Washington
-    </div>
+    <a class="hero-project-note" href="#grand-oasis">
+      Grand Oasis Cottages · Sammamish, WA <span aria-hidden="true">↓</span>
+    </a>
 
     <div class="container">
 
@@ -1590,20 +1615,29 @@
           class="col-lg-7"
           data-aos="fade-up"
         >
-          <article class="project-card">
-            <span class="project-type">
-              Residential Development
-            </span>
-
-            <h3>
-              Community-Oriented Housing
-            </h3>
-
-            <p>
-              Integrated planning and design for housing communities
-              that balance development feasibility, livability, open
-              space, circulation, and permitting requirements.
-            </p>
+          <article
+            id="grand-oasis"
+            class="project-card"
+            aria-labelledby="grand-oasis-title"
+            tabindex="-1"
+          >
+            <img
+              class="grand-oasis-sketch"
+              src="aim-site-sketch.png"
+              alt="Concept sketch showing cottage clusters and the access road at Grand Oasis"
+              width="2088"
+              height="1508"
+              loading="lazy"
+            />
+            <div class="grand-oasis-details">
+              <span class="project-type">Sammamish, WA · Concept planning</span>
+              <h3 id="grand-oasis-title">Grand Oasis Cottages</h3>
+              <p>
+                On this 5.78-acre site, our team is studying how to group
+                cottages around shared open spaces and give each cluster
+                access to the site road.
+              </p>
+            </div>
           </article>
         </div>
 
