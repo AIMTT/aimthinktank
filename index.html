@@ -359,30 +359,22 @@
       background-color: var(--primary-dark);
     }
 
-    .hero-stat-row {
-      position: relative;
-      z-index: 3;
-      margin-top: 90px;
-      border-top: 1px solid rgba(23, 23, 22, 0.16);
+    .hero-approach {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0 0.75rem;
+      margin: 28px 0 0;
+      color: var(--primary-dark);
+      font-size: 0.98rem;
     }
 
-    .hero-stat {
-      padding: 28px 0;
-    }
-
-    .hero-stat-label {
-      display: block;
-      margin-bottom: 8px;
-      color: rgba(23, 23, 22, 0.42);
+    .hero-approach span {
+      color: #625d54;
       font-size: 0.72rem;
       font-weight: 700;
       letter-spacing: 0.13em;
       text-transform: uppercase;
-    }
-
-    .hero-stat-value {
-      color: rgba(23, 23, 22, 0.86);
-      font-size: 0.98rem;
     }
 
     .hero-sketch-wrap {
@@ -933,14 +925,6 @@
         padding-bottom: 70px;
       }
 
-      .hero-stat-row {
-        margin-top: 55px;
-      }
-
-      .hero-stat {
-        padding: 18px 0;
-      }
-
       .section-padding {
         padding-top: 80px;
         padding-bottom: 80px;
@@ -1207,9 +1191,8 @@
         </h1>
 
         <p class="hero-description">
-          AIM THINK TANK is a multidisciplinary development and design
-          practice specializing in land development, land use,
-          architecture, permitting, and integrated project delivery.
+          We help Greater Seattle landowners and developers understand what
+          they can build, design it, and navigate permitting.
         </p>
 
         <div class="hero-actions">
@@ -1222,55 +1205,9 @@
           </a>
         </div>
 
-        <div class="hero-stat-row">
-          <div class="row">
-
-            <div class="col-6 col-md-3">
-              <div class="hero-stat">
-                <span class="hero-stat-label">
-                  Focus
-                </span>
-                <span class="hero-stat-value">
-                  Land Development
-                </span>
-              </div>
-            </div>
-
-            <div class="col-6 col-md-3">
-              <div class="hero-stat">
-                <span class="hero-stat-label">
-                  Expertise
-                </span>
-                <span class="hero-stat-value">
-                  Architecture
-                </span>
-              </div>
-            </div>
-
-            <div class="col-6 col-md-3">
-              <div class="hero-stat">
-                <span class="hero-stat-label">
-                  Approach
-                </span>
-                <span class="hero-stat-value">
-                  Integrated Delivery
-                </span>
-              </div>
-            </div>
-
-            <div class="col-6 col-md-3">
-              <div class="hero-stat">
-                <span class="hero-stat-label">
-                  Based In
-                </span>
-                <span class="hero-stat-value">
-                  Seattle, Washington
-                </span>
-              </div>
-            </div>
-
-          </div>
-        </div>
+        <p class="hero-approach">
+          <span>Approach</span> Integrated Delivery
+        </p>
 
       </div>
     </div>
